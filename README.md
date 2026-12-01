@@ -14,7 +14,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&multiline=false&width=700&lines=Systems+Developer+%7C+C%2B%2B20+%7C+Rust;Network+Programming+%7C+Linux+%7C+epoll;AI+%26+Machine+Learning+Engineer;Full-Stack+Developer+%7C+React+%7C+Django;Observability+%7C+Prometheus+%7C+Grafana;1st+Place+-+Wise+Hack+Hackathon+Winner;Building+high-performance+software)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&multiline=false&width=700&lines=Xen+Project+Contributor+%7C+Virtualization;Systems+Developer+%7C+C%2B%2B20+%7C+Rust;Network+Programming+%7C+Linux+%7C+epoll;AI+%26+Machine+Learning+Engineer;Full-Stack+Developer+%7C+React+%7C+Django;Observability+%7C+Prometheus+%7C+Grafana;1st+Place+-+Wise+Hack+Hackathon+Winner;Building+high-performance+software)](https://git.io/typing-svg)
 
 </div>
 
@@ -42,9 +42,32 @@ I monitor everything — **Prometheus** scrapes, **Grafana** dashboards, distrib
 
 **Linux is my native environment** — `gdb`, `valgrind`, `perf`, `strace`, `htop`, POSIX API daily.
 
-Hackathon winner · AI competition finalist · Event organizer · Open source builder.
+Xen Project contributor · Hackathon winner · AI competition finalist · Event organizer.
 
 **Based in Cameroon** — Open to remote collaborations worldwide.
+
+---
+
+## Open Source Contributions
+
+### [Xen Project](https://xenproject.org/) — hypervisor
+
+I contribute upstream to the Xen hypervisor through the
+[xen-devel](https://lists.xenproject.org/archives/html/xen-devel/) mailing list,
+following the project's patch-based review process.
+
+| Status | Patch | Area |
+|:-------|:------|:-----|
+| Under review | [tools/xenconsoled: fix detection of sscanf() failure in xs_gather()](https://lore.kernel.org/xen-devel/20261127222049.128481-1-balaandeguefrancoislionnel@gmail.com/) | Toolstack (C) |
+| Committed | [docs/man: fix typo in xl.1](https://xenbits.xen.org/gitweb/?p=xen.git;a=commit;h=2c8f95c80ad6ca75c02393ede5a6beec1442664b) | Documentation |
+| Committed | [docs/man: fix typos in xl.cfg.5](https://xenbits.xen.org/gitweb/?p=xen.git;a=commit;h=565f33d1b0d1484abe6295ceabfe2c4ebfa539ec) | Documentation |
+| Committed | [docs/man: fix typo in xl-network-configuration.5](https://xenbits.xen.org/gitweb/?p=xen.git;a=commit;h=6512ba7986f3a6cb1fbf3d247a9944b96b57e74f) | Documentation |
+| Committed | [docs/man: fix typo in xen-vtpmmgr.7](https://xenbits.xen.org/gitweb/?p=xen.git;a=commit;h=abc47aca98fa87e9fdebd0e9f7fbbbaa482056fb) | Documentation |
+
+All patches: [lore.kernel.org](https://lore.kernel.org/xen-devel/?q=f%3Abalaandeguefrancoislionnel)
+
+The xenconsoled fix was found with `gcc -fanalyzer` and reproduced in a nested
+test setup: Xen built from source, a busybox dom0 and a PV guest under QEMU/KVM.
 
 ---
 
